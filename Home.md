@@ -1,1 +1,1 @@
-https://pypi.org/project/bookstore/
+https://pypi.org/project/UW-RestClients-bookstore/
